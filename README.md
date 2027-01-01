@@ -1,0 +1,1 @@
+# arayan-sg-gizlilik
